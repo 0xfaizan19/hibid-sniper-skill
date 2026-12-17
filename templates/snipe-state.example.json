@@ -1,0 +1,27 @@
+{
+  "lots": {
+    "1234": {
+      "item": "Example item",
+      "seller": "Example Auctions",
+      "url": "https://hibid.com/lot/000000000/example",
+      "group": "example_group",
+      "cap": 10.0,
+      "expected_max_bid": 10.0,
+      "increments": [[9.0, 1.0], [47.5, 2.5], [195.0, 5.0]],
+      "fees": "(bid x 1.15 + $1.50) x 1.13",
+      "closes": "2026-01-01 19:30:00 EST",
+      "timer": "Thu Jan 1 19:25",
+      "timer_id": "abcd1234",
+      "timer_cron": "25 19 1 1 *",
+      "timer_prompt": "HiBid snipe: lot 1234 ... (full text, so it can be re-created)",
+      "registration": "Registered (auction 000000)",
+      "result": "pending",
+      "bids_placed": []
+    }
+  },
+  "example_group": {"rule": "win exactly one", "won_lot": null, "lots": ["1234"]},
+  "check_timers": [
+    {"timer_id": "efgh5678", "cron": "13 16 1 1 *", "what": "4:13 PM early check", "prompt": "..."}
+  ],
+  "log": []
+}
